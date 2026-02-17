@@ -1,0 +1,32 @@
+<html>
+<head>
+    <title>List of College</title>
+</head>
+<body>
+
+<h2>List of College</h2>
+
+<table border="2">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Loc</th>
+            <th>Pincode</th>
+            <th>City</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        {% for i in data %}
+        <tr>
+            <td>{{ i.name }}</td>
+            <td>{{ i.loc }}</td>
+            <td>{{ i.pincode }}</td>
+            <td>{{ i.city }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+</body>
+</html>
